@@ -242,7 +242,7 @@ export default function MobileAppCaseStudy() {
           ))}
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-4">
+        {/* <div className="flex flex-col sm:flex-row gap-4">
           <button className="group inline-flex items-center justify-center px-6 py-3 bg-white text-slate-900 rounded-lg font-semibold hover:bg-slate-100 transition-all duration-300">
             Explore Features
             <ChevronRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -250,7 +250,7 @@ export default function MobileAppCaseStudy() {
           <button className="group inline-flex items-center justify-center px-6 py-3 border border-white/30 rounded-lg font-semibold hover:bg-white/10 transition-all duration-300">
             Download APK
           </button>
-        </div>
+        </div> */}
       </div>
 
       {/* Floating Mobile Preview */}

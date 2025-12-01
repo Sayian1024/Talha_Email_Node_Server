@@ -5,8 +5,6 @@ import {
   Users, 
   Zap, 
   ChevronRight, 
-  ExternalLink, 
-  Github, 
   Building,
   User,
   Shield,
@@ -265,7 +263,7 @@ export default function HRMSERPCaseStudy() {
               })}
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4">
+            {/* <div className="flex flex-col sm:flex-row gap-4">
               <button className="group inline-flex items-center justify-center px-8 py-4 bg-white text-slate-900 rounded-lg font-semibold hover:bg-slate-100 transition-all duration-300 transform hover:scale-105">
                 View Development Progress
                 <ExternalLink className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -275,7 +273,7 @@ export default function HRMSERPCaseStudy() {
                 <Github className="mr-2 w-5 h-5" />
                 Source Code
               </button>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
