@@ -98,7 +98,7 @@ export default function Projects() {
       image: HRMS_Login,
       liveUrl: "#",
       featured: true,
-      additionalImages: [HRMS_Login, HRMS_Login, HRMS_Login] // Replace with actual images
+      additionalImages: [HRMS_Login] // Replace with actual images
     },
     {
       id: 2,
@@ -110,7 +110,7 @@ export default function Projects() {
       image: ncec_mobile_app,
       liveUrl: "#",
       featured: true,
-      additionalImages: [ncec_mobile_app, ncec_mobile_app, ncec_mobile_app]
+      additionalImages: [ncec_mobile_app]
     },
     {
       id: 3,

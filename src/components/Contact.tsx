@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Mail, Linkedin, Github, Briefcase, MapPin, Send } from 'lucide-react';
+import { Mail, Linkedin, Briefcase, MapPin, Send } from 'lucide-react';
 
 export default function Contact() {
   const [isVisible, setIsVisible] = useState(false);

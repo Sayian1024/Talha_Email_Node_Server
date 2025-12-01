@@ -1,6 +1,7 @@
 import { ChevronRight, Download } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import resume from '../assets/pdf/Project Managment Resume Updated.pdf';
 
 export default function Hero() {
   const [isVisible, setIsVisible] = useState<boolean>(false);
@@ -8,6 +9,25 @@ export default function Hero() {
   useEffect(() => {
     setIsVisible(true);
   }, []);
+
+  const handleDownloadCV = () => {
+    // Create a temporary anchor element
+    const link = document.createElement('a');
+    link.href = resume;
+    
+    // Extract the filename from the path or use a custom name
+    const fileName = resume.split('/').pop() || 'resume.pdf';
+    link.download = fileName; // This forces download
+    link.target = '_blank'; // Open in new tab as fallback
+    
+    // Append to body, click, and remove
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    
+    // Optional: Track download event
+    console.log('CV downloaded:', fileName);
+  };
 
   return (
     <section className="relative min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white overflow-hidden">
@@ -33,7 +53,7 @@ export default function Hero() {
 
             <p className="text-xl text-slate-300 mb-8 leading-relaxed max-w-2xl">
               I don't just build software—I build solutions that solve business problems.
-              With 2+ years of experience delivering ERP,Complain, Analytic Dashboard and SaaS systems for 12+ clients. 
+              With 2+ years of experience delivering ERP, Complain, Analytic Dashboard and SaaS systems for 12+ clients. 
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -45,7 +65,10 @@ export default function Hero() {
                 <ChevronRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </a>
 
-              <button className="group inline-flex items-center justify-center px-8 py-4 border-2 border-white/30 rounded-lg font-semibold hover:bg-white/10 transition-all duration-300">
+              <button 
+                onClick={handleDownloadCV}
+                className="group inline-flex items-center justify-center px-8 py-4 border-2 border-white/30 rounded-lg font-semibold hover:bg-white/10 transition-all duration-300 cursor-pointer"
+              >
                 <Download className="mr-2 w-5 h-5" />
                 Download CV
               </button>
@@ -98,11 +121,10 @@ export default function Hero() {
                   <p className="text-slate-400 text-sm">Complete HR management with mobile & web platforms</p>
                   
                   <Link to="/case-study/hrms_solution">
-                  <div className="mt-4 inline-flex items-center text-sm font-semibold text-blue-400 group-hover:translate-x-1 transition-transform">
-                    
-                    Learn More
-                    <ChevronRight className="ml-1 w-3 h-3" />
-                  </div>
+                    <div className="mt-4 inline-flex items-center text-sm font-semibold text-blue-400 group-hover:translate-x-1 transition-transform">
+                      Learn More
+                      <ChevronRight className="ml-1 w-3 h-3" />
+                    </div>
                   </Link>
                 </div>
 
@@ -111,12 +133,11 @@ export default function Hero() {
                   <h4 className="text-lg font-semibold mt-3 mb-2">Analytics Platform</h4>
                   <p className="text-slate-400 text-sm">Real-time KPIs and performance metrics visualization</p>
                   
-                  <Link
-                  to="/case-study/dashboard_solution">
-                  <div className="mt-4 inline-flex items-center text-sm font-semibold text-blue-400 group-hover:translate-x-1 transition-transform">
-                    Explore
-                    <ChevronRight className="ml-1 w-3 h-3" />
-                  </div>
+                  <Link to="/case-study/dashboard_solution">
+                    <div className="mt-4 inline-flex items-center text-sm font-semibold text-blue-400 group-hover:translate-x-1 transition-transform">
+                      Explore
+                      <ChevronRight className="ml-1 w-3 h-3" />
+                    </div>
                   </Link>
                 </div>
               </div>
